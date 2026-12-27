@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="assets/icon.png" width="128" height="128" alt="My Portico 图标">
+  <img src="assets/icon.png" width="128" height="128" alt="Zousan 图标">
 </p>
 
-<h1 align="center">My Portico</h1>
+<h1 align="center">Zousan</h1>
 
 <p align="center">快速、原生的 PostgreSQL 客户端，支持 macOS、Windows 和 Linux。<br>浏览和编辑表、编写 SQL、查看执行计划、向 AI 提问，并用安全规则守护生产数据库。</p>
 
 <p align="center">
-  <a href="https://github.com/shawnzxx/my-portico-release/releases/latest"><b>下载最新版本</b></a>
+  <a href="https://github.com/shawnzxx/zousan-releases/releases/latest"><b>下载最新版本</b></a>
 </p>
 
 <p align="center"><a href="README.md">English</a> | <b>简体中文</b></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/hero-dark.png">
-  <img src="screenshots/hero-light.png" alt="My Portico 主窗口：侧边栏是服务器中的表，表格中是 customers 表，下方的行检查器显示所选行的各个字段" width="100%">
+  <img src="screenshots/hero-light.png" alt="Zousan 主窗口：侧边栏是服务器中的表，表格中是 customers 表，下方的行检查器显示所选行的各个字段" width="100%">
 </picture>
 
 ## 快速预览
@@ -52,14 +52,14 @@
 
 ## 下载和安装
 
-你可以用一条命令安装 My Portico，也可以下载安装包。
+你可以用一条命令安装 Zousan，也可以下载安装包。
 
 ### 一条命令安装
 
 **macOS 和 Linux：**
 
 ```sh
-curl -fsSL https://github.com/shawnzxx/my-portico-release/releases/latest/download/install.sh | sh
+curl -fsSL https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.sh | sh
 ```
 
 在 macOS 上，这条命令会把应用安装到 `/Applications`；没有写入权限时，安装到 `~/Applications`。在 Linux 上，它会把应用安装到 `~/.local`，并添加到应用菜单。不需要管理员权限。
@@ -67,24 +67,24 @@ curl -fsSL https://github.com/shawnzxx/my-portico-release/releases/latest/downlo
 **Windows（PowerShell）：**
 
 ```powershell
-irm https://github.com/shawnzxx/my-portico-release/releases/latest/download/install.ps1 | iex
+irm https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.ps1 | iex
 ```
 
-这条命令会为当前用户把应用安装到 `%LOCALAPPDATA%\Programs\My Portico`。
+这条命令会为当前用户把应用安装到 `%LOCALAPPDATA%\Programs\Zousan`。
 
 ### 手动下载
 
-从[最新版本](https://github.com/shawnzxx/my-portico-release/releases/latest)下载适合你电脑的文件。
+从[最新版本](https://github.com/shawnzxx/zousan-releases/releases/latest)下载适合你电脑的文件。
 
 | 系统 | 文件 |
 | --- | --- |
-| macOS（Apple 芯片） | `my-portico-<version>-arm64.dmg` |
-| macOS（Intel） | `my-portico-<version>-amd64.dmg` |
-| Windows（x64） | `my-portico-setup-<version>-amd64.exe` |
-| Windows（ARM64） | `my-portico-setup-<version>-arm64.exe` |
-| Linux（x64），Debian 或 Ubuntu | `my-portico_<version>_amd64.deb` |
-| Linux（ARM64），Debian 或 Ubuntu | `my-portico_<version>_arm64.deb` |
-| Linux，其他发行版 | `my-portico-<version>-linux-<arch>.tar.gz` |
+| macOS（Apple 芯片） | `zousan-<version>-arm64.dmg` |
+| macOS（Intel） | `zousan-<version>-amd64.dmg` |
+| Windows（x64） | `zousan-setup-<version>-amd64.exe` |
+| Windows（ARM64） | `zousan-setup-<version>-arm64.exe` |
+| Linux（x64），Debian 或 Ubuntu | `zousan_<version>_amd64.deb` |
+| Linux（ARM64），Debian 或 Ubuntu | `zousan_<version>_arm64.deb` |
+| Linux，其他发行版 | `zousan-<version>-linux-<arch>.tar.gz` |
 
 每个版本中的 `SHA256SUMS` 列出了所有文件的校验和。
 
@@ -92,7 +92,7 @@ irm https://github.com/shawnzxx/my-portico-release/releases/latest/download/inst
 
 ## 更新
 
-My Portico 运行时会检查更新。你也可以在设置中选择 **Check for Updates…**。新版本准备好后，应用只下载变化的部分，点击 **Relaunch Now** 即可启动新版本。
+Zousan 运行时会检查更新。你也可以在设置中选择 **Check for Updates…**。新版本准备好后，应用只下载变化的部分，点击 **Relaunch Now** 即可启动新版本。
 
 ## 隐私
 
@@ -102,4 +102,4 @@ My Portico 运行时会检查更新。你也可以在设置中选择 **Check for
 
 ## 反馈
 
-发现了问题，或者有新想法？请[提交 issue](https://github.com/shawnzxx/my-portico-release/issues)。
+发现了问题，或者有新想法？请[提交 issue](https://github.com/shawnzxx/zousan-releases/issues)。
