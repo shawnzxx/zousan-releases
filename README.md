@@ -1,20 +1,20 @@
 <p align="center">
-  <img src="assets/icon.png" width="128" height="128" alt="My Portico icon">
+  <img src="assets/icon.png" width="128" height="128" alt="Zousan icon">
 </p>
 
-<h1 align="center">My Portico</h1>
+<h1 align="center">Zousan</h1>
 
 <p align="center">A fast, native PostgreSQL client for macOS, Windows and Linux.<br>Browse and edit tables, write SQL, read query plans and ask AI, with guardrails that keep production safe.</p>
 
 <p align="center">
-  <a href="https://github.com/shawnzxx/my-portico-release/releases/latest"><b>Download the latest version</b></a>
+  <a href="https://github.com/shawnzxx/zousan-releases/releases/latest"><b>Download the latest version</b></a>
 </p>
 
 <p align="center"><b>English</b> | <a href="README.zh-CN.md">简体中文</a></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="screenshots/hero-dark.png">
-  <img src="screenshots/hero-light.png" alt="My Portico's main window: the server's tables in the sidebar, the customers table in a grid, and the Row Inspector showing the chosen row's fields" width="100%">
+  <img src="screenshots/hero-light.png" alt="Zousan's main window: the server's tables in the sidebar, the customers table in a grid, and the Row Inspector showing the chosen row's fields" width="100%">
 </picture>
 
 ## See it in action
@@ -52,14 +52,14 @@
 
 ## Download and install
 
-You can install My Portico with one command or download an installer.
+You can install Zousan with one command or download an installer.
 
 ### Install with one command
 
 **macOS and Linux:**
 
 ```sh
-curl -fsSL https://github.com/shawnzxx/my-portico-release/releases/latest/download/install.sh | sh
+curl -fsSL https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.sh | sh
 ```
 
 On macOS, the command installs the app in `/Applications`, or in `~/Applications` when you cannot write there. On Linux, it installs the app in `~/.local` and adds it to your applications menu. You do not need administrator rights.
@@ -67,24 +67,24 @@ On macOS, the command installs the app in `/Applications`, or in `~/Applications
 **Windows (PowerShell):**
 
 ```powershell
-irm https://github.com/shawnzxx/my-portico-release/releases/latest/download/install.ps1 | iex
+irm https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.ps1 | iex
 ```
 
-The command installs the app for your user in `%LOCALAPPDATA%\Programs\My Portico`.
+The command installs the app for your user in `%LOCALAPPDATA%\Programs\Zousan`.
 
 ### Download manually
 
-Get the file for your computer from the [latest release](https://github.com/shawnzxx/my-portico-release/releases/latest).
+Get the file for your computer from the [latest release](https://github.com/shawnzxx/zousan-releases/releases/latest).
 
 | System | File |
 | --- | --- |
-| macOS (Apple silicon) | `my-portico-<version>-arm64.dmg` |
-| macOS (Intel) | `my-portico-<version>-amd64.dmg` |
-| Windows (x64) | `my-portico-setup-<version>-amd64.exe` |
-| Windows (ARM64) | `my-portico-setup-<version>-arm64.exe` |
-| Linux (x64), Debian or Ubuntu | `my-portico_<version>_amd64.deb` |
-| Linux (ARM64), Debian or Ubuntu | `my-portico_<version>_arm64.deb` |
-| Linux, other distributions | `my-portico-<version>-linux-<arch>.tar.gz` |
+| macOS (Apple silicon) | `zousan-<version>-arm64.dmg` |
+| macOS (Intel) | `zousan-<version>-amd64.dmg` |
+| Windows (x64) | `zousan-setup-<version>-amd64.exe` |
+| Windows (ARM64) | `zousan-setup-<version>-arm64.exe` |
+| Linux (x64), Debian or Ubuntu | `zousan_<version>_amd64.deb` |
+| Linux (ARM64), Debian or Ubuntu | `zousan_<version>_arm64.deb` |
+| Linux, other distributions | `zousan-<version>-linux-<arch>.tar.gz` |
 
 `SHA256SUMS` in each release lists the checksum of every file.
 
@@ -92,7 +92,7 @@ Get the file for your computer from the [latest release](https://github.com/shaw
 
 ## Updates
 
-My Portico checks for updates while it runs. You can also choose **Check for Updates…** in Settings. When a new version is ready, the app downloads only what changed, and **Relaunch Now** starts the new version.
+Zousan checks for updates while it runs. You can also choose **Check for Updates…** in Settings. When a new version is ready, the app downloads only what changed, and **Relaunch Now** starts the new version.
 
 ## Privacy
 
@@ -102,4 +102,4 @@ My Portico checks for updates while it runs. You can also choose **Check for Upd
 
 ## Feedback
 
-Found a bug or have an idea? [Open an issue](https://github.com/shawnzxx/my-portico-release/issues).
+Found a bug or have an idea? [Open an issue](https://github.com/shawnzxx/zousan-releases/issues).
