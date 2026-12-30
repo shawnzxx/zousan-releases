@@ -63,6 +63,27 @@ pre {
 
 footer { display: flex; gap: 16px; border-top: 1px solid var(--border); padding-top: 24px; padding-bottom: 48px; color: var(--muted); font-size: 14px; }
 
+.cmd { display: flex; gap: 8px; align-items: stretch; max-width: 800px; margin: 0 auto; }
+.cmd pre { flex: 1; min-width: 0; margin: 0; }
+.copy {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+  color: var(--text); font: inherit; font-size: 13px; padding: 0 16px; cursor: pointer; white-space: nowrap;
+}
+.copy .done, .copy.copied .idle { display: none; }
+.copy.copied .done { display: inline; }
+
+#faq { max-width: 800px; margin: 0 auto; }
+details { border-top: 1px solid var(--border); padding: 12px 0; }
+summary { cursor: pointer; font-weight: 600; }
+details p { color: var(--muted); margin: 8px 0 0; }
+
+/* Zousan installs on computers only: phones and tablets get a note instead. */
+.touch-only { display: none; }
+@media (hover: none) and (pointer: coarse) {
+  .touch-only { display: block; }
+  .desktop-only { display: none; }
+}
+
 @media (max-width: 760px) {
   .feature, .grid { grid-template-columns: 1fr; gap: 16px; }
 }

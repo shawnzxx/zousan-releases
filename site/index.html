@@ -3,9 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zousan, a fast native PostgreSQL client</title>
+<title>Zousan, a PostgreSQL client with guardrails for production</title>
 <meta name="description" content="A native PostgreSQL client for macOS, Windows and Linux, with visual query plans, AI that asks before it acts and guardrails for production.">
 <meta name="theme-color" content="#0f1216">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zousan.shawnzhang-dev.workers.dev/">
+<meta property="og:title" content="Zousan, a PostgreSQL client with guardrails for production">
+<meta property="og:description" content="A native desktop app for macOS, Windows and Linux. 为生产库加上护栏的 PostgreSQL 客户端。">
+<meta property="og:image" content="https://zousan.shawnzhang-dev.workers.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.png">
 <link rel="stylesheet" href="style.css">
 <script>
@@ -26,6 +34,7 @@
   <nav>
     <a href="#features"><span class="en">Features</span><span class="zh">功能</span></a>
     <a href="#download"><span class="en">Download</span><span class="zh">下载</span></a>
+    <a href="#faq"><span class="en">FAQ</span><span class="zh">常见问题</span></a>
     <a href="https://github.com/shawnzxx/zousan-releases">GitHub</a>
     <button type="button" id="lang-toggle"><span class="en">中文</span><span class="zh">English</span></button>
   </nav>
@@ -36,8 +45,8 @@
 <section class="hero">
   <img class="icon" src="assets/icon.png" width="96" height="96" alt="Zousan icon">
   <h1>
-    <span class="en">The PostgreSQL client that keeps production safe</span>
-    <span class="zh">让生产库更安全的<br>PostgreSQL 客户端</span>
+    <span class="en">A PostgreSQL client with guardrails for production</span>
+    <span class="zh">为生产库加上护栏的<br>PostgreSQL 客户端</span>
   </h1>
   <p class="lead">
     <span class="en">Zousan is a fast, native app for macOS, Windows and Linux. Browse and edit tables, write SQL, read query plans and ask AI.</span>
@@ -111,18 +120,55 @@
 
 <section id="download">
   <h2><span class="en">Download Zousan</span><span class="zh">下载 Zousan</span></h2>
+  <p class="touch-only"><span class="en">Zousan is a desktop app for macOS, Windows and Linux. Open this page on your computer to download it.</span><span class="zh">Zousan 是 macOS、Windows 和 Linux 上的桌面应用，请在电脑上打开本页下载。</span></p>
+  <div class="desktop-only">
   <p><span class="en">Install with one command:</span><span class="zh">一行命令安装：</span></p>
   <p class="label">macOS / Linux</p>
-  <pre><code>curl -fsSL https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.sh | sh</code></pre>
+  <div class="cmd">
+    <pre><code>curl -fsSL https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.sh | sh</code></pre>
+    <button type="button" class="copy"><span class="idle"><span class="en">Copy</span><span class="zh">复制</span></span><span class="done"><span class="en">Copied</span><span class="zh">已复制</span></span></button>
+  </div>
   <p class="label">Windows (PowerShell)</p>
-  <pre><code>irm https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.ps1 | iex</code></pre>
+  <div class="cmd">
+    <pre><code>irm https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.ps1 | iex</code></pre>
+    <button type="button" class="copy"><span class="idle"><span class="en">Copy</span><span class="zh">复制</span></span><span class="done"><span class="en">Copied</span><span class="zh">已复制</span></span></button>
+  </div>
   <p class="actions">
     <a class="button primary" href="https://github.com/shawnzxx/zousan-releases/releases/latest"><span class="en">Get the installers</span><span class="zh">获取安装包</span></a>
   </p>
+  </div>
   <p class="note">
     <span class="en">macOS (Apple silicon and Intel), Windows (x64 and ARM64) and Linux (x64 and ARM64, needs WebKitGTK). The macOS app is signed and notarized by Apple. The Windows installer is not signed yet, so SmartScreen may warn you.</span>
     <span class="zh">支持 macOS（Apple 芯片与 Intel）、Windows（x64 与 ARM64）和 Linux（x64 与 ARM64，需要 WebKitGTK）。macOS 应用已经过 Apple 签名和公证。Windows 安装包尚未签名，SmartScreen 可能会提示风险。</span>
   </p>
+</section>
+
+<section id="faq">
+  <h2><span class="en">FAQ</span><span class="zh">常见问题</span></h2>
+  <details>
+    <summary><span class="en">Which systems does it run on?</span><span class="zh">支持哪些系统？</span></summary>
+    <p><span class="en">macOS (Apple silicon and Intel), Windows (x64 and ARM64) and Linux (x64 and ARM64, with WebKitGTK installed). It is a desktop app, not a phone app.</span><span class="zh">macOS（Apple 芯片与 Intel）、Windows（x64 与 ARM64）和 Linux（x64 与 ARM64，需要 WebKitGTK）。它是电脑上的桌面应用，没有手机版。</span></p>
+  </details>
+  <details>
+    <summary><span class="en">Where are my passwords kept?</span><span class="zh">密码保存在哪里？</span></summary>
+    <p><span class="en">In the system's secret store: Keychain on macOS, Credential Manager on Windows, Secret Service on Linux. They are never written to the app's files.</span><span class="zh">保存在系统的密钥存储里：macOS 钥匙串、Windows 凭据管理器、Linux Secret Service。不会写进应用自己的文件。</span></p>
+  </details>
+  <details>
+    <summary><span class="en">Does the AI see my data?</span><span class="zh">AI 能看到我的数据吗？</span></summary>
+    <p><span class="en">AI is off until you set it up. It sees table and column names, not rows, unless you turn on Send sample data to the AI. You can keep any server's schema and data away from AI.</span><span class="zh">在你设置之前 AI 是关闭的。它只能看到表名和列名，看不到数据行，除非你打开 Send sample data to the AI。也可以让任意一台服务器的结构和数据完全不发给 AI。</span></p>
+  </details>
+  <details>
+    <summary><span class="en">Can the guardrails stop every mistake?</span><span class="zh">护栏能挡住所有误操作吗？</span></summary>
+    <p><span class="en">No. Read-only and Double-confirm protect against accidents made through the app. They do not replace database permissions.</span><span class="zh">不能。Read-only 和 Double-confirm 防的是通过本应用发生的误操作，不能代替数据库本身的权限控制。</span></p>
+  </details>
+  <details>
+    <summary><span class="en">Is the installer signed?</span><span class="zh">安装包有签名吗？</span></summary>
+    <p><span class="en">The macOS app is signed and notarized by Apple. The Windows installer is not signed yet, so SmartScreen may warn you.</span><span class="zh">macOS 应用已经过 Apple 签名和公证。Windows 安装包尚未签名，SmartScreen 可能会提示风险。</span></p>
+  </details>
+  <details>
+    <summary><span class="en">How do updates work?</span><span class="zh">怎么更新？</span></summary>
+    <p><span class="en">Choose Check for Updates in Settings, or turn on automatic checks there. Updates are verified with a signature before they are installed.</span><span class="zh">在设置里选择检查更新，或在那里打开自动检查。更新包会先验证签名再安装。</span></p>
+  </details>
 </section>
 
 </main>
@@ -140,6 +186,24 @@
     root.dataset.lang = lang;
     root.lang = lang === "zh" ? "zh-CN" : "en";
     try { localStorage.setItem("lang", lang); } catch (e) {}
+  });
+
+  document.querySelectorAll(".copy").forEach(function (button) {
+    var code = button.parentNode.querySelector("code");
+    function select() {
+      var range = document.createRange();
+      range.selectNodeContents(code);
+      getSelection().removeAllRanges();
+      getSelection().addRange(range);
+    }
+    button.addEventListener("click", function () {
+      // Without clipboard access, leave the command selected for ⌘C / Ctrl+C.
+      if (!navigator.clipboard) { select(); return; }
+      navigator.clipboard.writeText(code.textContent).then(function () {
+        button.classList.add("copied");
+        setTimeout(function () { button.classList.remove("copied"); }, 2000);
+      }, select);
+    });
   });
 </script>
 </body>
