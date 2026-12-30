@@ -1,0 +1,5 @@
+# Keep tool files off the public site. .wrangler/ holds account details.
+.wrangler
+.gitignore
+.assetsignore
+wrangler.jsonc
