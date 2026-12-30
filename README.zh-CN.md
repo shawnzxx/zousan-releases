@@ -36,7 +36,7 @@
 - **浏览和编辑表。** 筛选、排序、翻页。顺着外键跳到被引用的行，再跳回来。以字段或 JSON 查看一行，暂存修改，准备好后一起保存。结构（Structure）和 DDL 视图展示表的组成。
 - **好用的 SQL 编辑器。** 表名和列名补全、格式化、注释，运行前就标出错误。每次运行都记入历史，可搜索、可加星标。支持打开和保存 `.sql` 文件。
 - **可视化执行计划。** Explain 和 Explain Analyze 以树形展示执行计划。每个步骤显示耗时和行数，并用一句话标出性能热点。
-- **先问你，再行动的 AI。** 按 ⌘K，用自然语言询问你的数据。AI 能写 SQL、解释错误和执行计划，还能修复执行失败的语句。在你确认之前，不会有任何内容写入编辑器，也不会运行任何语句。*Preview* 会在一个必定回滚的事务中试运行修改。支持 Claude Code、Codex、Gemini CLI、Ollama、OpenAI、Anthropic、DeepSeek、OpenRouter 以及任何兼容 OpenAI 的服务。
+- **先问你，再行动的 AI。** 按 ⌘K，用自然语言询问你的数据。AI 能写 SQL、解释错误和执行计划，还能修复执行失败的语句。在你确认之前，不会有任何内容写入编辑器，AI 给出的 SQL 也不会运行。开启 **Send sample data to the AI** 后，它可能先用只读查询核对结果，查询会列在回答里，且从不在 Production Protection 服务器上执行。*Preview* 会在一个必定回滚的事务中试运行修改。支持 Claude Code、Codex、Gemini CLI、Ollama、OpenAI、Anthropic、DeepSeek、OpenRouter 以及任何兼容 OpenAI 的服务。
 - **生产环境的安全规则。** 为每个服务器设置执行规则（Execution Rule）：**只读**（Read-only）拦截所有写入，**二次确认**（Double-confirm）在保存或运行前展示整批改动。DROP、TRUNCATE 和不带 WHERE 的 DELETE 会先询问你。你可以禁止任意服务器的结构和数据发送给 AI。
 - **键盘优先。** 快速打开（⌘P）可跳转到任意表、视图、查询或服务器。命令面板（⇧⌘P）列出所有命令及其快捷键。
 - **导入和导出。** 将行或查询结果导出为 CSV、JSON 或 SQL INSERT 语句，也可以把 CSV 导入为新行。
