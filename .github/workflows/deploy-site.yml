@@ -1,0 +1,40 @@
+name: Deploy site
+
+# Publishes site/ to Cloudflare Workers static assets when a change to it lands
+# on main. Run it by hand from the Actions tab to redeploy without a change.
+#
+# Needs two repository secrets (Settings -> Secrets and variables -> Actions):
+#   CLOUDFLARE_API_TOKEN   from the "Edit Cloudflare Workers" token template
+#   CLOUDFLARE_ACCOUNT_ID  the account that holds the "zousan" Worker
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/deploy-site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-site # one deploy at a time, the newest commit last
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # A manual run from another branch must not replace the live page.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: site
+          wranglerVersion: "4.177.0"
