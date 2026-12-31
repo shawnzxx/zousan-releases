@@ -99,3 +99,11 @@ details p { color: var(--muted); margin: 8px 0 0; }
   .bar nav { flex-wrap: wrap; gap: 8px 12px; font-size: 13px; }
   .bar nav .lang { padding: 2px 8px; }
 }
+
+/* Terms, privacy and refund pages. */
+.legal h1 { font-size: 32px; margin-top: 0; }
+.legal h2 { font-size: 20px; margin: 32px 0 8px; }
+.legal p, .legal li { color: var(--muted); }
+.legal strong { color: var(--text); }
+.legal .updated { font-size: 13px; }
+footer { flex-wrap: wrap; }
