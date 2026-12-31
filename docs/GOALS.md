@@ -34,7 +34,7 @@ Every goal has a metric, a baseline, a target, and a guardrail. Ordering = prior
 
 ### Website (`site/public`) → serves G1, G2
 
-- **Metric:** failing checks out of 4: `/zh/` returns 200; `/` declares `hreflang`; the sitemap lists 2 URLs; `/` has a `WebSite` name in structured data.
+- **Metric:** failing checks out of 4: `/zh/` returns 200; `/` declares `hreflang`; the sitemap lists both home pages; `/` has a `WebSite` name in structured data.
 - **Baseline:** 4 of 4 failing (measured 2026-12-31 on the live site).
 - **Target:** 0 failing after the next deploy.
 - **Guardrail:** `/` with its stylesheet and images stays under 850,000 bytes (baseline 814,632).
@@ -43,7 +43,7 @@ Every goal has a metric, a baseline, a target, and a guardrail. Ordering = prior
   ```bash
   curl -s -o /dev/null -w '%{http_code}\n' https://zousan.app/zh/
   curl -s https://zousan.app/ | grep -c 'hreflang='
-  curl -s https://zousan.app/sitemap.xml | grep -c '<loc>'
+  curl -s https://zousan.app/sitemap.xml | grep -cE '<loc>https://zousan.app/(zh/)?</loc>'
   curl -s https://zousan.app/ | grep -c '"WebSite"'
   for f in "" style.css assets/{icon.png,favicon.png,hero-dark.webp,sql.webp,plan.webp,ai.webp,quick-open.webp}; do curl -s "https://zousan.app/$f"; done | wc -c
   ```
