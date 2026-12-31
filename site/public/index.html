@@ -1,22 +1,34 @@
 <!doctype html>
-<html lang="en" data-lang="en">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zousan: PostgreSQL client for Mac, Windows and Linux</title>
 <meta name="description" content="Zousan is a native PostgreSQL client for Mac, Windows and Linux, with visual query plans, AI that asks before it acts and guardrails for production.">
 <link rel="canonical" href="https://zousan.app/">
+<link rel="alternate" hreflang="en" href="https://zousan.app/">
+<link rel="alternate" hreflang="zh-CN" href="https://zousan.app/zh/">
+<link rel="alternate" hreflang="x-default" href="https://zousan.app/">
 <meta name="theme-color" content="#0f1216">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Zousan">
 <meta property="og:url" content="https://zousan.app/">
 <meta property="og:title" content="Zousan: PostgreSQL client for Mac, Windows and Linux">
-<meta property="og:description" content="A native desktop app for macOS, Windows and Linux. 为生产库加上护栏的 PostgreSQL 客户端。">
+<meta property="og:description" content="A native desktop app for macOS, Windows and Linux. PostgreSQL with guardrails for production.">
 <meta property="og:image" content="https://zousan.app/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/favicon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Zousan",
+  "url": "https://zousan.app/"
+}
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -30,158 +42,146 @@
   "image": "https://zousan.app/assets/og.png"
 }
 </script>
-<script>
-  // Set the language before first paint so the page does not flash the other one.
-  (function () {
-    var saved = null;
-    try { saved = localStorage.getItem("lang"); } catch (e) {}
-    var lang = saved || (/^zh/i.test(navigator.language) ? "zh" : "en");
-    document.documentElement.dataset.lang = lang;
-    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
-  })();
-</script>
 </head>
 <body>
-
 <header class="bar">
-  <a class="brand" href="#top"><img src="assets/icon.png" width="28" height="28" alt="">Zousan</a>
+  <a class="brand" href="#top"><img src="/assets/icon.png" width="28" height="28" alt="">Zousan</a>
   <nav>
-    <a href="#features"><span class="en">Features</span><span class="zh">功能</span></a>
-    <a href="#download"><span class="en">Download</span><span class="zh">下载</span></a>
-    <a href="#faq"><span class="en">FAQ</span><span class="zh">常见问题</span></a>
+    <a href="#features">Features</a>
+    <a href="#download">Download</a>
+    <a href="#faq">FAQ</a>
     <a href="https://github.com/shawnzxx/zousan-releases">GitHub</a>
-    <button type="button" id="lang-toggle"><span class="en">中文</span><span class="zh">English</span></button>
+    <a class="lang" href="/zh/" hreflang="zh-CN" lang="zh-CN">中文</a>
   </nav>
 </header>
 
 <main id="top">
-
 <section class="hero">
-  <img class="icon" src="assets/icon.png" width="96" height="96" alt="Zousan icon">
+  <img class="icon" src="/assets/icon.png" width="96" height="96" alt="Zousan icon">
   <h1>
-    <span class="en">A PostgreSQL client with guardrails for production</span>
-    <span class="zh">为生产库加上护栏的<br>PostgreSQL 客户端</span>
+    A PostgreSQL client with guardrails for production
+
   </h1>
   <p class="lead">
-    <span class="en">Zousan is a fast, native app for macOS, Windows and Linux. Browse and edit tables, write SQL, read query plans and ask AI.</span>
-    <span class="zh">Zousan 是 macOS、Windows 和 Linux 上快速的原生应用。浏览和编辑数据表、写 SQL、看执行计划、向 AI 提问。</span>
+    Zousan is a fast, native app for macOS, Windows and Linux. Browse and edit tables, write SQL, read query plans and ask AI.
+
   </p>
   <p class="actions">
-    <a class="button primary" href="#download"><span class="en">Download</span><span class="zh">立即下载</span></a>
-    <a class="button en" href="https://github.com/shawnzxx/zousan-releases#readme">Read more</a>
-    <a class="button zh" href="https://github.com/shawnzxx/zousan-releases/blob/main/README.zh-CN.md">查看说明</a>
+    <a class="button primary" href="#download">Download</a>
+    <a class="button" href="https://github.com/shawnzxx/zousan-releases#readme">Read more</a>
+
   </p>
-  <img class="shot" src="assets/hero-dark.webp" width="2400" height="1560" alt="Zousan's main window with tables in the sidebar, a data grid and the Row Inspector">
+  <img class="shot" src="/assets/hero-dark.webp" width="2400" height="1560" alt="Zousan's main window with tables in the sidebar, a data grid and the Row Inspector">
 </section>
 
 <section id="features">
-  <h2><span class="en">What is inside</span><span class="zh">主要功能</span></h2>
+  <h2>What is inside</h2>
 
   <article class="feature">
     <div>
-      <h3><span class="en">Write SQL, see results</span><span class="zh">写 SQL，看结果</span></h3>
-      <p class="en">Completion for tables and columns, formatting, errors marked before you run, and a searchable history of every run.</p>
-      <p class="zh">表名和字段补全、格式化、运行前标出错误，每次执行都记录在可搜索的历史里。</p>
+      <h3>Write SQL, see results</h3>
+      <p>Completion for tables and columns, formatting, errors marked before you run, and a searchable history of every run.</p>
+
     </div>
-    <img src="assets/sql.webp" alt="The SQL editor with a query and its results" loading="lazy">
+    <img src="/assets/sql.webp" width="1600" height="1041" alt="The SQL editor with a query and its results" loading="lazy">
   </article>
 
   <article class="feature">
     <div>
-      <h3><span class="en">See why a query is slow</span><span class="zh">看清查询为什么慢</span></h3>
-      <p class="en">Explain and Explain Analyze draw the plan as a tree, with time and rows on each step and hotspots in plain words.</p>
-      <p class="zh">Explain 和 Explain Analyze 把执行计划画成树，每一步显示耗时和行数，并用平实的语言指出热点。</p>
+      <h3>See why a query is slow</h3>
+      <p>Explain and Explain Analyze draw the plan as a tree, with time and rows on each step and hotspots in plain words.</p>
+
     </div>
-    <img src="assets/plan.webp" alt="A visual query plan with its slowest step marked" loading="lazy">
+    <img src="/assets/plan.webp" width="1600" height="1041" alt="A visual query plan with its slowest step marked" loading="lazy">
   </article>
 
   <article class="feature">
     <div>
-      <h3><span class="en">AI that asks before it acts</span><span class="zh">先问你再动手的 AI</span></h3>
-      <p class="en">Press ⌘K and ask in plain words. Nothing enters your editor and the SQL it proposes runs only when you choose. With Send sample data to the AI on, it may first check its work with read-only queries, shown in the answer and never run on Production servers.</p>
-      <p class="zh">按 ⌘K 用自然语言提问。在你点头之前，内容不会写入编辑器，它给出的 SQL 也不会执行。开启 Send sample data to the AI 后，它可能先用只读查询核对结果，查询会列在回答里，且从不在 Production 服务器上执行。</p>
+      <h3>AI that asks before it acts</h3>
+      <p>Press ⌘K and ask in plain words. Nothing enters your editor and the SQL it proposes runs only when you choose. With Send sample data to the AI on, it may first check its work with read-only queries, shown in the answer and never run on Production servers.</p>
+
     </div>
-    <img src="assets/ai.webp" alt="The AI panel answering with SQL and a preview of its rows" loading="lazy">
+    <img src="/assets/ai.webp" width="1600" height="1041" alt="The AI panel answering with SQL and a preview of its rows" loading="lazy">
   </article>
 
   <article class="feature">
     <div>
-      <h3><span class="en">Jump anywhere with ⌘P</span><span class="zh">⌘P 直达任何地方</span></h3>
-      <p class="en">Quick Open finds any table, view, query or server as you type. The Command Palette lists every command with its shortcut.</p>
-      <p class="zh">Quick Open 边输入边查找表、视图、查询和服务器。命令面板列出所有命令和快捷键。</p>
+      <h3>Jump anywhere with ⌘P</h3>
+      <p>Quick Open finds any table, view, query or server as you type. The Command Palette lists every command with its shortcut.</p>
+
     </div>
-    <img src="assets/quick-open.webp" alt="Quick Open finding tables as you type" loading="lazy">
+    <img src="/assets/quick-open.webp" width="1600" height="1041" alt="Quick Open finding tables as you type" loading="lazy">
   </article>
 
   <div class="grid">
     <div>
-      <h3><span class="en">Guardrails for production</span><span class="zh">生产环境护栏</span></h3>
-      <p class="en">Mark a server Read-only or Double-confirm. DROP, TRUNCATE and DELETE without WHERE ask first.</p>
-      <p class="zh">把服务器设为只读或二次确认。DROP、TRUNCATE 和不带 WHERE 的 DELETE 会先询问。</p>
+      <h3>Guardrails for production</h3>
+      <p>Mark a server Read-only or Double-confirm. DROP, TRUNCATE and DELETE without WHERE ask first.</p>
+
     </div>
     <div>
-      <h3><span class="en">Connect your way</span><span class="zh">多种连接方式</span></h3>
-      <p class="en">TLS, SSH tunnels with keys or certificates, and a Pre-Connect script for short-lived tokens. Passwords stay in the system keychain.</p>
-      <p class="zh">TLS、密钥或证书的 SSH 隧道，以及获取短期令牌的 Pre-Connect 脚本。密码保存在系统钥匙串。</p>
+      <h3>Connect your way</h3>
+      <p>TLS, SSH tunnels with keys or certificates, and a Pre-Connect script for short-lived tokens. Passwords stay in the system keychain.</p>
+
     </div>
     <div>
-      <h3><span class="en">Import, export, watch</span><span class="zh">导入、导出、监控</span></h3>
-      <p class="en">Export CSV, JSON or SQL, import CSV, and see which session is blocking which.</p>
-      <p class="zh">导出 CSV、JSON 或 SQL，导入 CSV，查看哪个会话阻塞了哪个。</p>
+      <h3>Import, export, watch</h3>
+      <p>Export CSV, JSON or SQL, import CSV, and see which session is blocking which.</p>
+
     </div>
   </div>
 </section>
 
 <section id="download">
-  <h2><span class="en">Download Zousan</span><span class="zh">下载 Zousan</span></h2>
-  <p class="touch-only"><span class="en">Zousan is a desktop app for macOS, Windows and Linux. Open this page on your computer to download it.</span><span class="zh">Zousan 是 macOS、Windows 和 Linux 上的桌面应用，请在电脑上打开本页下载。</span></p>
+  <h2>Download Zousan</h2>
+  <p class="touch-only">Zousan is a desktop app for macOS, Windows and Linux. Open this page on your computer to download it.</p>
   <div class="desktop-only">
-  <p><span class="en">Install with one command:</span><span class="zh">一行命令安装：</span></p>
+  <p>Install with one command:</p>
   <p class="label">macOS / Linux</p>
   <div class="cmd">
     <pre><code>curl -fsSL https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.sh | sh</code></pre>
-    <button type="button" class="copy"><span class="idle"><span class="en">Copy</span><span class="zh">复制</span></span><span class="done"><span class="en">Copied</span><span class="zh">已复制</span></span></button>
+    <button type="button" class="copy"><span class="idle">Copy</span><span class="done">Copied</span></button>
   </div>
   <p class="label">Windows (PowerShell)</p>
   <div class="cmd">
     <pre><code>irm https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.ps1 | iex</code></pre>
-    <button type="button" class="copy"><span class="idle"><span class="en">Copy</span><span class="zh">复制</span></span><span class="done"><span class="en">Copied</span><span class="zh">已复制</span></span></button>
+    <button type="button" class="copy"><span class="idle">Copy</span><span class="done">Copied</span></button>
   </div>
   <p class="actions">
-    <a class="button primary" href="https://github.com/shawnzxx/zousan-releases/releases/latest"><span class="en">Get the installers</span><span class="zh">获取安装包</span></a>
+    <a class="button primary" href="https://github.com/shawnzxx/zousan-releases/releases/latest">Get the installers</a>
   </p>
   </div>
   <p class="note">
-    <span class="en">macOS (Apple silicon and Intel), Windows (x64 and ARM64) and Linux (x64 and ARM64, needs WebKitGTK). The macOS app is signed and notarized by Apple. The Windows installer is not signed yet, so SmartScreen may warn you.</span>
-    <span class="zh">支持 macOS（Apple 芯片与 Intel）、Windows（x64 与 ARM64）和 Linux（x64 与 ARM64，需要 WebKitGTK）。macOS 应用已经过 Apple 签名和公证。Windows 安装包尚未签名，SmartScreen 可能会提示风险。</span>
+    macOS (Apple silicon and Intel), Windows (x64 and ARM64) and Linux (x64 and ARM64, needs WebKitGTK). The macOS app is signed and notarized by Apple. The Windows installer is not signed yet, so SmartScreen may warn you.
+
   </p>
 </section>
 
 <section id="faq">
-  <h2><span class="en">FAQ</span><span class="zh">常见问题</span></h2>
+  <h2>FAQ</h2>
   <details>
-    <summary><span class="en">Which systems does it run on?</span><span class="zh">支持哪些系统？</span></summary>
-    <p><span class="en">macOS (Apple silicon and Intel), Windows (x64 and ARM64) and Linux (x64 and ARM64, with WebKitGTK installed). It is a desktop app, not a phone app.</span><span class="zh">macOS（Apple 芯片与 Intel）、Windows（x64 与 ARM64）和 Linux（x64 与 ARM64，需要 WebKitGTK）。它是电脑上的桌面应用，没有手机版。</span></p>
+    <summary>Which systems does it run on?</summary>
+    <p>macOS (Apple silicon and Intel), Windows (x64 and ARM64) and Linux (x64 and ARM64, with WebKitGTK installed). It is a desktop app, not a phone app.</p>
   </details>
   <details>
-    <summary><span class="en">Where are my passwords kept?</span><span class="zh">密码保存在哪里？</span></summary>
-    <p><span class="en">In the system's secret store: Keychain on macOS, Credential Manager on Windows, Secret Service on Linux. They are never written to the app's files.</span><span class="zh">保存在系统的密钥存储里：macOS 钥匙串、Windows 凭据管理器、Linux Secret Service。不会写进应用自己的文件。</span></p>
+    <summary>Where are my passwords kept?</summary>
+    <p>In the system's secret store: Keychain on macOS, Credential Manager on Windows, Secret Service on Linux. They are never written to the app's files.</p>
   </details>
   <details>
-    <summary><span class="en">Does the AI see my data?</span><span class="zh">AI 能看到我的数据吗？</span></summary>
-    <p><span class="en">AI is off until you set it up. It sees table and column names, not rows, unless you turn on Send sample data to the AI. You can keep any server's schema and data away from AI.</span><span class="zh">在你设置之前 AI 是关闭的。它只能看到表名和列名，看不到数据行，除非你打开 Send sample data to the AI。也可以让任意一台服务器的结构和数据完全不发给 AI。</span></p>
+    <summary>Does the AI see my data?</summary>
+    <p>AI is off until you set it up. It sees table and column names, not rows, unless you turn on Send sample data to the AI. You can keep any server's schema and data away from AI.</p>
   </details>
   <details>
-    <summary><span class="en">Can the guardrails stop every mistake?</span><span class="zh">护栏能挡住所有误操作吗？</span></summary>
-    <p><span class="en">No. Read-only and Double-confirm protect against accidents made through the app. They do not replace database permissions.</span><span class="zh">不能。Read-only 和 Double-confirm 防的是通过本应用发生的误操作，不能代替数据库本身的权限控制。</span></p>
+    <summary>Can the guardrails stop every mistake?</summary>
+    <p>No. Read-only and Double-confirm protect against accidents made through the app. They do not replace database permissions.</p>
   </details>
   <details>
-    <summary><span class="en">Is the installer signed?</span><span class="zh">安装包有签名吗？</span></summary>
-    <p><span class="en">The macOS app is signed and notarized by Apple. The Windows installer is not signed yet, so SmartScreen may warn you.</span><span class="zh">macOS 应用已经过 Apple 签名和公证。Windows 安装包尚未签名，SmartScreen 可能会提示风险。</span></p>
+    <summary>Is the installer signed?</summary>
+    <p>The macOS app is signed and notarized by Apple. The Windows installer is not signed yet, so SmartScreen may warn you.</p>
   </details>
   <details>
-    <summary><span class="en">How do updates work?</span><span class="zh">怎么更新？</span></summary>
-    <p><span class="en">Choose Check for Updates in Settings, or turn on automatic checks there. Updates are verified with a signature before they are installed.</span><span class="zh">在设置里选择检查更新，或在那里打开自动检查。更新包会先验证签名再安装。</span></p>
+    <summary>How do updates work?</summary>
+    <p>Choose Check for Updates in Settings, or turn on automatic checks there. Updates are verified with a signature before they are installed.</p>
   </details>
 </section>
 
@@ -189,18 +189,20 @@
 
 <footer>
   <span>Zousan</span>
-  <a href="https://github.com/shawnzxx/zousan-releases/releases"><span class="en">Releases</span><span class="zh">版本记录</span></a>
-  <a href="https://github.com/shawnzxx/zousan-releases/issues"><span class="en">Feedback</span><span class="zh">反馈</span></a>
+  <a href="https://github.com/shawnzxx/zousan-releases/releases">Releases</a>
+  <a href="https://github.com/shawnzxx/zousan-releases/issues">Feedback</a>
 </footer>
 
 <script>
-  document.getElementById("lang-toggle").addEventListener("click", function () {
-    var root = document.documentElement;
-    var lang = root.dataset.lang === "zh" ? "en" : "zh";
-    root.dataset.lang = lang;
-    root.lang = lang === "zh" ? "zh-CN" : "en";
-    try { localStorage.setItem("lang", lang); } catch (e) {}
-  });
+  // Offer the Chinese page instead of redirecting, so search engines and readers can reach both.
+  if (/^zh/i.test(navigator.language)) {
+    var hint = document.createElement("a");
+    hint.className = "lang-hint";
+    hint.href = "/zh/";
+    hint.lang = "zh-CN";
+    hint.textContent = "查看中文版 →";
+    document.getElementById("top").prepend(hint);
+  }
 
   document.querySelectorAll(".copy").forEach(function (button) {
     var code = button.parentNode.querySelector("code");
