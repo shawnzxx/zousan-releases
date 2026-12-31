@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zousan：Mac、Windows、Linux 的 PostgreSQL 客户端</title>
+<meta name="description" content="Zousan 是 macOS、Windows 和 Linux 上的原生 PostgreSQL 客户端：可视化执行计划、先问你再动手的 AI，以及保护生产库的护栏。">
+<link rel="canonical" href="https://zousan.app/zh/">
+<link rel="alternate" hreflang="en" href="https://zousan.app/">
+<link rel="alternate" hreflang="zh-CN" href="https://zousan.app/zh/">
+<link rel="alternate" hreflang="x-default" href="https://zousan.app/">
+<meta name="theme-color" content="#0f1216">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zousan">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://zousan.app/zh/">
+<meta property="og:title" content="Zousan：Mac、Windows、Linux 的 PostgreSQL 客户端">
+<meta property="og:description" content="Zousan 是 macOS、Windows 和 Linux 上的原生 PostgreSQL 客户端：可视化执行计划、先问你再动手的 AI，以及保护生产库的护栏。">
+<meta property="og:image" content="https://zousan.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Zousan",
+  "description": "Zousan 是 macOS、Windows 和 Linux 上的原生 PostgreSQL 客户端：可视化执行计划、先问你再动手的 AI，以及保护生产库的护栏。",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "macOS, Windows, Linux",
+  "url": "https://zousan.app/zh/",
+  "downloadUrl": "https://github.com/shawnzxx/zousan-releases/releases/latest",
+  "image": "https://zousan.app/assets/og.png"
+}
+</script>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#top"><img src="/assets/icon.png" width="28" height="28" alt="">Zousan</a>
+  <nav>
+    <a href="#features">功能</a>
+    <a href="#download">下载</a>
+    <a href="#faq">常见问题</a>
+    <a href="https://github.com/shawnzxx/zousan-releases">GitHub</a>
+    <a class="lang" href="/" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img class="icon" src="/assets/icon.png" width="96" height="96" alt="Zousan 图标">
+  <h1>
+    为生产库加上护栏的<br>PostgreSQL 客户端
+  </h1>
+  <p class="lead">
+    Zousan 是 macOS、Windows 和 Linux 上快速的原生应用。浏览和编辑数据表、写 SQL、看执行计划、向 AI 提问。
+  </p>
+  <p class="actions">
+    <a class="button primary" href="#download">立即下载</a>
+    <a class="button" href="https://github.com/shawnzxx/zousan-releases/blob/main/README.zh-CN.md">查看说明</a>
+  </p>
+  <img class="shot" src="/assets/hero-dark.webp" width="2400" height="1560" alt="Zousan 主窗口：侧边栏的数据表、数据网格和行详情面板">
+</section>
+
+<section id="features">
+  <h2>主要功能</h2>
+
+  <article class="feature">
+    <div>
+      <h3>写 SQL，看结果</h3>
+      <p>表名和字段补全、格式化、运行前标出错误，每次执行都记录在可搜索的历史里。</p>
+    </div>
+    <img src="/assets/sql.webp" width="1600" height="1041" alt="SQL 编辑器中的查询和查询结果" loading="lazy">
+  </article>
+
+  <article class="feature">
+    <div>
+      <h3>看清查询为什么慢</h3>
+      <p>Explain 和 Explain Analyze 把执行计划画成树，每一步显示耗时和行数，并用平实的语言指出热点。</p>
+    </div>
+    <img src="/assets/plan.webp" width="1600" height="1041" alt="可视化执行计划，标出最慢的一步" loading="lazy">
+  </article>
+
+  <article class="feature">
+    <div>
+      <h3>先问你再动手的 AI</h3>
+      <p>按 ⌘K 用自然语言提问。在你点头之前，内容不会写入编辑器，它给出的 SQL 也不会执行。开启 Send sample data to the AI 后，它可能先用只读查询核对结果，查询会列在回答里，且从不在 Production 服务器上执行。</p>
+    </div>
+    <img src="/assets/ai.webp" width="1600" height="1041" alt="AI 面板给出 SQL 和结果预览" loading="lazy">
+  </article>
+
+  <article class="feature">
+    <div>
+      <h3>⌘P 直达任何地方</h3>
+      <p>Quick Open 边输入边查找表、视图、查询和服务器。命令面板列出所有命令和快捷键。</p>
+    </div>
+    <img src="/assets/quick-open.webp" width="1600" height="1041" alt="Quick Open 边输入边查找数据表" loading="lazy">
+  </article>
+
+  <div class="grid">
+    <div>
+      <h3>生产环境护栏</h3>
+      <p>把服务器设为只读或二次确认。DROP、TRUNCATE 和不带 WHERE 的 DELETE 会先询问。</p>
+    </div>
+    <div>
+      <h3>多种连接方式</h3>
+      <p>TLS、密钥或证书的 SSH 隧道，以及获取短期令牌的 Pre-Connect 脚本。密码保存在系统钥匙串。</p>
+    </div>
+    <div>
+      <h3>导入、导出、监控</h3>
+      <p>导出 CSV、JSON 或 SQL，导入 CSV，查看哪个会话阻塞了哪个。</p>
+    </div>
+  </div>
+</section>
+
+<section id="download">
+  <h2>下载 Zousan</h2>
+  <p class="touch-only">Zousan 是 macOS、Windows 和 Linux 上的桌面应用，请在电脑上打开本页下载。</p>
+  <div class="desktop-only">
+  <p>一行命令安装：</p>
+  <p class="label">macOS / Linux</p>
+  <div class="cmd">
+    <pre><code>curl -fsSL https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.sh | sh</code></pre>
+    <button type="button" class="copy"><span class="idle">复制</span><span class="done">已复制</span></button>
+  </div>
+  <p class="label">Windows (PowerShell)</p>
+  <div class="cmd">
+    <pre><code>irm https://github.com/shawnzxx/zousan-releases/releases/latest/download/install.ps1 | iex</code></pre>
+    <button type="button" class="copy"><span class="idle">复制</span><span class="done">已复制</span></button>
+  </div>
+  <p class="actions">
+    <a class="button primary" href="https://github.com/shawnzxx/zousan-releases/releases/latest">获取安装包</a>
+  </p>
+  </div>
+  <p class="note">
+    支持 macOS（Apple 芯片与 Intel）、Windows（x64 与 ARM64）和 Linux（x64 与 ARM64，需要 WebKitGTK）。macOS 应用已经过 Apple 签名和公证。Windows 安装包尚未签名，SmartScreen 可能会提示风险。
+  </p>
+</section>
+
+<section id="faq">
+  <h2>常见问题</h2>
+  <details>
+    <summary>支持哪些系统？</summary>
+    <p>macOS（Apple 芯片与 Intel）、Windows（x64 与 ARM64）和 Linux（x64 与 ARM64，需要 WebKitGTK）。它是电脑上的桌面应用，没有手机版。</p>
+  </details>
+  <details>
+    <summary>密码保存在哪里？</summary>
+    <p>保存在系统的密钥存储里：macOS 钥匙串、Windows 凭据管理器、Linux Secret Service。不会写进应用自己的文件。</p>
+  </details>
+  <details>
+    <summary>AI 能看到我的数据吗？</summary>
+    <p>在你设置之前 AI 是关闭的。它只能看到表名和列名，看不到数据行，除非你打开 Send sample data to the AI。也可以让任意一台服务器的结构和数据完全不发给 AI。</p>
+  </details>
+  <details>
+    <summary>护栏能挡住所有误操作吗？</summary>
+    <p>不能。Read-only 和 Double-confirm 防的是通过本应用发生的误操作，不能代替数据库本身的权限控制。</p>
+  </details>
+  <details>
+    <summary>安装包有签名吗？</summary>
+    <p>macOS 应用已经过 Apple 签名和公证。Windows 安装包尚未签名，SmartScreen 可能会提示风险。</p>
+  </details>
+  <details>
+    <summary>怎么更新？</summary>
+    <p>在设置里选择检查更新，或在那里打开自动检查。更新包会先验证签名再安装。</p>
+  </details>
+</section>
+
+</main>
+
+<footer>
+  <span>Zousan</span>
+  <a href="https://github.com/shawnzxx/zousan-releases/releases">版本记录</a>
+  <a href="https://github.com/shawnzxx/zousan-releases/issues">反馈</a>
+</footer>
+
+<script>
+  document.querySelectorAll(".copy").forEach(function (button) {
+    var code = button.parentNode.querySelector("code");
+    function select() {
+      var range = document.createRange();
+      range.selectNodeContents(code);
+      getSelection().removeAllRanges();
+      getSelection().addRange(range);
+    }
+    button.addEventListener("click", function () {
+      // Without clipboard access, leave the command selected for ⌘C / Ctrl+C.
+      if (!navigator.clipboard) { select(); return; }
+      navigator.clipboard.writeText(code.textContent).then(function () {
+        button.classList.add("copied");
+        setTimeout(function () { button.classList.remove("copied"); }, 2000);
+      }, select);
+    });
+  });
+</script>
+</body>
+</html>
