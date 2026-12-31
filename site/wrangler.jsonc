@@ -1,11 +1,13 @@
-// Cloudflare Workers static assets. A merge to main deploys this folder
+// Cloudflare Workers static assets. A merge to main deploys public/
 // (.github/workflows/deploy-site.yml); `npx wrangler deploy` here does it by hand.
+// Only public/ is published: tools put node_modules/ and .wrangler/ (which holds
+// account details) beside this file.
 //
 // To serve the page from your own domain, once its zone is on this Cloudflare
 // account:
 //   1. Add:  "routes": [{ "pattern": "example.com", "custom_domain": true }],
 //   2. Give the API token access to that zone.
-//   3. Change og:url and og:image in index.html to the new address.
+//   3. Change og:url and og:image in public/index.html to the new address.
 {
   "name": "zousan",
   "compatibility_date": "2026-12-01",
@@ -13,5 +15,5 @@
   "workers_dev": true,
   // Old version URLs stay reachable when on, including any bad upload.
   "preview_urls": false,
-  "assets": { "directory": "." }
+  "assets": { "directory": "./public" }
 }
