@@ -7,6 +7,7 @@
 <p align="center">快速、原生的 PostgreSQL 客户端，支持 macOS、Windows 和 Linux。<br>浏览和编辑表、编写 SQL、查看执行计划、向 AI 提问，并用安全规则守护生产数据库。</p>
 
 <p align="center">
+  <a href="https://zousan.app/"><b>官网</b></a> ·
   <a href="https://github.com/shawnzxx/zousan-releases/releases/latest"><b>下载最新版本</b></a>
 </p>
 

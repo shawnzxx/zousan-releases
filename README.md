@@ -7,6 +7,7 @@
 <p align="center">A fast, native PostgreSQL client for macOS, Windows and Linux.<br>Browse and edit tables, write SQL, read query plans and ask AI, with guardrails that keep production safe.</p>
 
 <p align="center">
+  <a href="https://zousan.app/"><b>Website</b></a> ·
   <a href="https://github.com/shawnzxx/zousan-releases/releases/latest"><b>Download the latest version</b></a>
 </p>
 
