@@ -1,6 +1,6 @@
 # Project Goals: findability of https://zousan.app
 
-**Status: proposed. The owner has not approved these goals yet.**
+**Status: approved by the owner on 2026-12-31.**
 
 Every goal has a metric, a baseline, a target, and a guardrail. Ordering = priority when goals conflict.
 
@@ -9,7 +9,7 @@ Every goal has a metric, a baseline, a target, and a guardrail. Ordering = prior
 ### G1 — Someone who searches for Zousan by name finds zousan.app
 
 - **Metric:** whether Google has indexed `https://zousan.app/` (yes/no), and its position for the queries `zousan postgresql` and `zousan app`.
-- **Baseline:** not found in Google: the owner searched `zousan` and did not see the site (reported 2026-12-31). The domain went live that day. Index state in Search Console is not measured yet (no property).
+- **Baseline:** not indexed. Search Console reports `/` and `/zh/` as "Discovered - currently not indexed", so there is no position (measured 2026-12-31, the day the domain went live). The sitemap was submitted and indexing requested the same day.
 - **Target:** indexed by 2027-01-14; in the top 3 for `zousan postgresql` by 2027-01-31. The bare word `zousan` is not a target: it is a common Japanese word (ぞうさん).
 - **Guardrail:** false or unreleased feature claims on the page: 0.
 - **Method:** Search Console > URL Inspection for `https://zousan.app/`; the two queries in a private window; compare the page with `README.md`.
@@ -25,12 +25,16 @@ Every goal has a metric, a baseline, a target, and a guardrail. Ordering = prior
 ### G3 — Other sites link to zousan.app
 
 - **Metric:** linking domains.
-- **Baseline:** not measured (needs Search Console). Known: the README of this repository links to the site; the repository's "Website" field still points to the retired `workers.dev` address (2026-12-31).
+- **Baseline:** not measured: the Search Console property was added on 2026-12-31. Known: the README of this repository and its "Website" field link to the site.
 - **Target:** 5 linking domains by 2027-03-31.
 - **Guardrail:** paid or bulk-submitted links: 0.
 - **Method:** Search Console > Links > Top linking sites.
 
 ## Subsystem goals
+
+None open.
+
+## Met goals
 
 ### Website (`site/public`) → serves G1, G2
 
@@ -47,7 +51,4 @@ Every goal has a metric, a baseline, a target, and a guardrail. Ordering = prior
   curl -s https://zousan.app/ | grep -c '"WebSite"'
   for f in "" style.css assets/{icon.png,favicon.png,hero-dark.webp,sql.webp,plan.webp,ai.webp,quick-open.webp}; do curl -s "https://zousan.app/$f"; done | wc -c
   ```
-
-## Met goals
-
-None yet.
+- **Met:** 2026-12-31. 0 of 4 failing (target 0); guardrail 811,015 bytes (limit 850,000). Keep both as a standard when the site changes.
