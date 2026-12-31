@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zousan pricing: Free, Pro and Lifetime</title>
+<meta name="description" content="Zousan is free for everyday PostgreSQL work. Pro and Lifetime add AI, SSH tunnels and connect scripts, paid once. Everything is free during beta.">
+<link rel="canonical" href="https://zousan.app/pricing/">
+<link rel="alternate" hreflang="en" href="https://zousan.app/pricing/">
+<link rel="alternate" hreflang="zh-CN" href="https://zousan.app/zh/pricing/">
+<link rel="alternate" hreflang="x-default" href="https://zousan.app/pricing/">
+<meta name="theme-color" content="#0f1216">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zousan">
+<meta property="og:url" content="https://zousan.app/pricing/">
+<meta property="og:title" content="Zousan pricing: Free, Pro and Lifetime">
+<meta property="og:description" content="Zousan is free for everyday PostgreSQL work. Pro and Lifetime add AI, SSH tunnels and connect scripts, paid once. Everything is free during beta.">
+<meta property="og:image" content="https://zousan.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="/"><img src="/assets/icon.png" width="28" height="28" alt="">Zousan</a>
+  <nav>
+    <a href="/#features">Features</a>
+    <a href="/pricing/" aria-current="page">Pricing</a>
+    <a href="/#download">Download</a>
+    <a href="/#faq">FAQ</a>
+    <a href="https://github.com/shawnzxx/zousan-releases">GitHub</a>
+    <a class="lang" href="/zh/pricing/" hreflang="zh-CN" lang="zh-CN">中文</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="pricing">
+  <h1>Free for everyday work. Pay once for more.</h1>
+  <p class="lead">No subscription. Browsing, editing and querying your databases stays free.</p>
+  <p class="notice">Zousan is in beta: every feature, including the Pro ones, is free today. There is nothing to buy yet. These are the planned plans and prices.</p>
+
+  <div class="plans">
+    <article class="plan">
+      <h2>Free</h2>
+      <p class="price">$0 <span>forever</span></p>
+      <ul>
+        <li>Direct and TLS connections</li>
+        <li>Browse, filter and edit tables</li>
+        <li>SQL editor with completion and history</li>
+        <li>Visual query plans</li>
+        <li>Read-only and Double-confirm guardrails</li>
+        <li>Import, export and server activity</li>
+      </ul>
+      <a class="button" href="/#download">Download</a>
+    </article>
+    <article class="plan featured">
+      <h2>Pro</h2>
+      <p class="price">$19.90 <span>one-time</span></p>
+      <ul>
+        <li>Everything in Free</li>
+        <li>AI that writes, fixes and explains SQL and plans</li>
+        <li>AI agents on your computer (MCP)</li>
+        <li>Connect via SSH Tunnel, with a Pre-Tunnel script</li>
+        <li>Your own Pre-Connect shell script</li>
+        <li>One year of updates</li>
+        <li>All your Macs, PCs and Linux machines</li>
+      </ul>
+      <a class="button primary" href="/#download">Try it free in beta</a>
+    </article>
+    <article class="plan">
+      <h2>Lifetime</h2>
+      <p class="price">$49.90 <span>one-time</span></p>
+      <ul>
+        <li>Everything in Pro</li>
+        <li>Every future update</li>
+        <li>No renewals</li>
+        <li>Early builds on the Beta channel</li>
+        <li>All your Macs, PCs and Linux machines</li>
+      </ul>
+      <a class="button" href="/#download">Try it free in beta</a>
+    </article>
+  </div>
+</section>
+
+<section id="pricing-faq" class="narrow">
+  <h2>Questions about pricing</h2>
+  <details>
+    <summary>Do I have to pay now?</summary>
+    <p>No. Every feature is free during beta, and there is no checkout yet.</p>
+  </details>
+  <details>
+    <summary>What happens when paid plans start?</summary>
+    <p>Every install gets 30 days of Pro first. After that, the Free features keep working, and AI, SSH Tunnel and connect scripts need Pro or Lifetime.</p>
+  </details>
+  <details>
+    <summary>Will I lose my saved servers or queries?</summary>
+    <p>No. They stay on your computer. A server that uses an SSH Tunnel or a connect script needs Pro or Lifetime to connect again after the 30 days.</p>
+  </details>
+  <details>
+    <summary>What happens after Pro's year of updates?</summary>
+    <p>You keep Pro in every version released during that year. Versions released later run as Free until you renew or move to Lifetime.</p>
+  </details>
+  <details>
+    <summary>Is AI usage included in the price?</summary>
+    <p>No. You bring your own AI: an API key, a command line tool you are signed in to, or a model running on your computer. Your AI provider charges for usage, if it charges at all.</p>
+  </details>
+</section>
+</main>
+
+<footer>
+  <span>Zousan</span>
+  <a href="https://github.com/shawnzxx/zousan-releases/releases">Releases</a>
+  <a href="https://github.com/shawnzxx/zousan-releases/issues">Feedback</a>
+</footer>
+<script>
+  // Offer the Chinese page instead of redirecting, so search engines and readers can reach both.
+  if (/^zh/i.test(navigator.language)) {
+    var hint = document.createElement("a");
+    hint.className = "lang-hint";
+    hint.href = "/zh/pricing/";
+    hint.lang = "zh-CN";
+    hint.textContent = "查看中文版 →";
+    document.getElementById("top").prepend(hint);
+  }
+</script>
+</body>
+</html>
