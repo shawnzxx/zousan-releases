@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zousan pricing: Free, Pro and Lifetime</title>
-<meta name="description" content="Zousan is free for everyday PostgreSQL work. Pro and Lifetime add AI, SSH tunnels and connect scripts, paid once. Everything is free during beta.">
+<title>Zousan pricing: free to connect and query, pay once for AI</title>
+<meta name="description" content="Zousan is a free PostgreSQL client, SSH tunnels and connect scripts included. AI features are paid once. Everything is free during beta.">
 <link rel="canonical" href="https://zousan.app/pricing/">
 <link rel="alternate" hreflang="en" href="https://zousan.app/pricing/">
 <link rel="alternate" hreflang="zh-CN" href="https://zousan.app/zh/pricing/">
@@ -13,8 +13,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Zousan">
 <meta property="og:url" content="https://zousan.app/pricing/">
-<meta property="og:title" content="Zousan pricing: Free, Pro and Lifetime">
-<meta property="og:description" content="Zousan is free for everyday PostgreSQL work. Pro and Lifetime add AI, SSH tunnels and connect scripts, paid once. Everything is free during beta.">
+<meta property="og:title" content="Zousan pricing: free to connect and query, pay once for AI">
+<meta property="og:description" content="Zousan is a free PostgreSQL client, SSH tunnels and connect scripts included. AI features are paid once. Everything is free during beta.">
 <meta property="og:image" content="https://zousan.app/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -37,16 +37,18 @@
 
 <main id="top">
 <section class="pricing">
-  <h1>Free for everyday work. Pay once for more.</h1>
-  <p class="lead">No subscription. Browsing, editing and querying your databases stays free.</p>
-  <p class="notice">Zousan is in beta: every feature, including the Pro ones, is free today. There is nothing to buy yet. These are the planned plans and prices.</p>
+  <p class="badge">Beta: every feature is free for everyone</p>
+  <h1>Connect and query for free. Pay once for AI.</h1>
+  <p class="lead">No subscription. SSH tunnels, connect scripts and production guardrails are all in Free.</p>
 
   <div class="plans">
     <article class="plan">
       <h2>Free</h2>
       <p class="price">$0 <span>forever</span></p>
+      <p class="plan-note">Everything you need to work with PostgreSQL.</p>
       <ul>
-        <li>Direct and TLS connections</li>
+        <li>Direct, TLS and SSH Tunnel connections</li>
+        <li>Your own Pre-Connect and Pre-Tunnel scripts</li>
         <li>Browse, filter and edit tables</li>
         <li>SQL editor with completion and history</li>
         <li>Visual query plans</li>
@@ -55,33 +57,62 @@
       </ul>
       <a class="button" href="/#download">Download</a>
     </article>
-    <article class="plan featured">
+    <article class="plan">
       <h2>Pro</h2>
       <p class="price">$19.90 <span>one-time</span></p>
+      <p class="plan-note">AI, with a year of updates.</p>
       <ul>
         <li>Everything in Free</li>
         <li>AI that writes, fixes and explains SQL and plans</li>
         <li>AI agents on your computer (MCP)</li>
-        <li>Connect via SSH Tunnel, with a Pre-Tunnel script</li>
-        <li>Your own Pre-Connect shell script</li>
         <li>One year of updates</li>
         <li>All your Macs, PCs and Linux machines</li>
       </ul>
-      <a class="button primary" href="/#download">Try it free in beta</a>
+      <span class="button soon">Available when paid plans start</span>
     </article>
-    <article class="plan">
-      <h2>Lifetime</h2>
-      <p class="price">$49.90 <span>one-time</span></p>
+    <article class="plan featured">
+      <p class="ribbon">Founder price</p>
+      <h2>Founder Lifetime</h2>
+      <p class="price">$29.90 <span>one-time</span></p>
+      <p class="plan-note">First 50 buyers. Planned regular price: $49.90.</p>
       <ul>
         <li>Everything in Pro</li>
         <li>Every future update</li>
         <li>No renewals</li>
-        <li>Early builds on the Beta channel</li>
         <li>All your Macs, PCs and Linux machines</li>
+        <li>Full refund within 30 days</li>
       </ul>
-      <a class="button" href="/#download">Try it free in beta</a>
+      <span class="button soon">Not on sale yet</span>
     </article>
   </div>
+  <p class="note">You cannot buy anything yet. Until paid plans start, you get every feature without paying.</p>
+</section>
+
+<section id="timeline">
+  <h2>What happens when</h2>
+  <ol class="steps">
+    <li>
+      <p class="when">Now</p>
+      <h3>Beta</h3>
+      <p>Everyone uses every feature, AI included, for free. Nothing is sold.</p>
+    </li>
+    <li>
+      <p class="when">Next</p>
+      <h3>Founder sales open</h3>
+      <p>The first 50 buyers pay $29.90. The app stays the same for everyone: a founder is buying a permanent licence for later.</p>
+    </li>
+    <li>
+      <p class="when">Later</p>
+      <h3>Paid plans start</h3>
+      <p>Founders get a licence key at the email they paid with. Everyone else who updates to the paid version gets 30 days of Pro.</p>
+    </li>
+    <li>
+      <p class="when">After 30 days</p>
+      <h3>Only AI locks</h3>
+      <p>Without a licence, the AI features stop. Connections, tables, SQL and everything else keep working.</p>
+    </li>
+  </ol>
+  <p class="note">If we never release the paid plans, every founder gets a full refund.</p>
 </section>
 
 <section id="pricing-faq" class="narrow">
@@ -91,12 +122,12 @@
     <p>No. Every feature is free during beta, and there is no checkout yet.</p>
   </details>
   <details>
-    <summary>What happens when paid plans start?</summary>
-    <p>Every install gets 30 days of Pro first. After that, the Free features keep working, and AI, SSH Tunnel and connect scripts need Pro or Lifetime.</p>
+    <summary>I use the beta. What does a founder get that I don't?</summary>
+    <p>During beta, nothing: you both have every feature. When paid plans start, a founder keeps AI and every future update for good. Without a licence you keep the Free features and get a 30-day Pro trial.</p>
   </details>
   <details>
     <summary>Will I lose my saved servers or queries?</summary>
-    <p>No. They stay on your computer. A server that uses an SSH Tunnel or a connect script needs Pro or Lifetime to connect again after the 30 days.</p>
+    <p>No. They stay on your computer, and every server keeps connecting, including those with an SSH Tunnel or a connect script.</p>
   </details>
   <details>
     <summary>What happens after Pro's year of updates?</summary>
