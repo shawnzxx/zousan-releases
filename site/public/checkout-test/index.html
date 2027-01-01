@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Zousan checkout test (sandbox)</title>
+<meta name="theme-color" content="#0f1216">
+<link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/style.css">
+<style>
+  .checkout-test { max-width: 560px; }
+  .checkout-test button { display: block; width: 100%; margin: 12px 0; padding: 12px; font: inherit; font-weight: 600; color: var(--bg); background: var(--accent); border: 0; border-radius: 8px; cursor: pointer; }
+  .checkout-test button:disabled { opacity: .5; cursor: default; }
+  .checkout-test code { user-select: all; }
+  .checkout-test pre { color: var(--muted); font-size: 13px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="/"><img src="/assets/icon.png" width="28" height="28" alt="">Zousan</a>
+</header>
+
+<main>
+<section class="legal checkout-test">
+  <h1>Checkout test (sandbox)</h1>
+  <p><strong>This page is for testing only. Nothing is sold here and no money moves. Do not enter a real card.</strong></p>
+  <p>Test card: <code>4242 4242 4242 4242</code>, any future expiry date, CVC <code>100</code>.</p>
+  <button type="button" data-price="pri_01mb92wqmp55f5rasr1kz9a7w5" disabled>Test Pro, $49.90</button>
+  <button type="button" data-price="pri_01mb92yj9d66nrcvdn9mcbtw40" disabled>Test Founder, $29.90</button>
+  <pre id="log" aria-live="polite"></pre>
+</section>
+</main>
+
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+// Paddle sandbox only. The client-side token is public by design and the price
+// IDs exist only in the sandbox account, so this page cannot charge anyone.
+(function () {
+  var log = document.getElementById("log");
+  function write(line) { log.textContent += line + "\n"; }
+  if (!window.Paddle) { write("Paddle.js did not load. Check your network or ad blocker."); return; }
+  Paddle.Environment.set("sandbox");
+  Paddle.Initialize({
+    token: "test_4c97b0df8941f8b5ce05e2bf132",
+    eventCallback: function (event) {
+      if (!event.name) return;
+      var line = event.name;
+      if (event.name === "checkout.completed") line += " " + event.data.transaction_id;
+      if (event.name === "checkout.error") line += " " + (event.detail || "");
+      write(line);
+    }
+  });
+  document.querySelectorAll("button[data-price]").forEach(function (button) {
+    button.disabled = false;
+    button.addEventListener("click", function () {
+      Paddle.Checkout.open({ items: [{ priceId: button.dataset.price, quantity: 1 }] });
+    });
+  });
+})();
+</script>
+</body>
+</html>
