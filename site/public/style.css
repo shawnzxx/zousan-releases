@@ -82,20 +82,31 @@ details p { color: var(--muted); margin: 8px 0 0; }
 .bar nav a[aria-current="page"] { color: var(--text); }
 
 .pricing { text-align: center; }
-.notice { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; max-width: 640px; margin: 0 auto; font-size: 14px; }
-.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 32px; text-align: left; }
-.plan { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
-.plan.featured { border-color: var(--brand); }
+.badge { display: inline-block; margin: 0; border: 1px solid var(--brand); border-radius: 999px; padding: 4px 16px; font-size: 13px; font-weight: 600; }
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 40px; text-align: left; }
+.plan { position: relative; display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 24px; }
+.plan.featured { border: 2px solid var(--brand); }
+.ribbon { position: absolute; top: -12px; right: 16px; margin: 0; background: var(--brand); color: #14171c; border-radius: 999px; padding: 2px 12px; font-size: 12px; font-weight: 700; }
+.plan-note { color: var(--muted); font-size: 14px; margin: 0 0 16px; min-height: 62px; border-bottom: 1px solid var(--border); padding-bottom: 16px; }
+.button.soon { border-style: dashed; color: var(--muted); cursor: default; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.steps li { border-top: 2px solid var(--border); padding-top: 16px; }
+.steps li:first-child { border-color: var(--brand); }
+.steps p { color: var(--muted); font-size: 14px; margin: 0; }
+.steps .when { font-size: 13px; margin-bottom: 4px; }
 .plan h2 { font-size: 20px; margin: 0; }
-.price { font-size: 36px; font-weight: 700; margin: 8px 0 16px; }
+.price { font-size: 36px; font-weight: 700; margin: 8px 0; }
 .price span { color: var(--muted); font-size: 14px; font-weight: 400; }
 .plan ul { margin: 0 0 24px; padding-left: 20px; flex: 1; }
 .plan li { margin-bottom: 8px; }
 .plan .button { text-align: center; }
+#timeline h2, #timeline .note { text-align: center; }
 .narrow { max-width: 800px; margin: 0 auto; }
 
 @media (max-width: 760px) {
-  .feature, .grid, .plans { grid-template-columns: 1fr; gap: 16px; }
+  .feature, .grid, .plans, .steps { grid-template-columns: 1fr; gap: 16px; }
+  .plans { gap: 24px; }
+  .plan-note { min-height: 0; }
   .bar nav { flex-wrap: wrap; gap: 8px 12px; font-size: 13px; }
   .bar nav .lang { padding: 2px 8px; }
 }

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zousan 定价：Free、Pro 和 Lifetime</title>
-<meta name="description" content="Zousan 日常的 PostgreSQL 操作免费。Pro 和 Lifetime 增加 AI、SSH 隧道和连接脚本，一次付费。测试期间全部功能免费。">
+<title>Zousan 定价：连接和查询免费，AI 功能一次付费</title>
+<meta name="description" content="Zousan 是免费的 PostgreSQL 客户端，包含 SSH 隧道和连接脚本。AI 功能一次付费。测试期间全部功能免费。">
 <link rel="canonical" href="https://zousan.app/zh/pricing/">
 <link rel="alternate" hreflang="en" href="https://zousan.app/pricing/">
 <link rel="alternate" hreflang="zh-CN" href="https://zousan.app/zh/pricing/">
@@ -14,8 +14,8 @@
 <meta property="og:site_name" content="Zousan">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:url" content="https://zousan.app/zh/pricing/">
-<meta property="og:title" content="Zousan 定价：Free、Pro 和 Lifetime">
-<meta property="og:description" content="Zousan 日常的 PostgreSQL 操作免费。Pro 和 Lifetime 增加 AI、SSH 隧道和连接脚本，一次付费。测试期间全部功能免费。">
+<meta property="og:title" content="Zousan 定价：连接和查询免费，AI 功能一次付费">
+<meta property="og:description" content="Zousan 是免费的 PostgreSQL 客户端，包含 SSH 隧道和连接脚本。AI 功能一次付费。测试期间全部功能免费。">
 <meta property="og:image" content="https://zousan.app/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -38,16 +38,18 @@
 
 <main id="top">
 <section class="pricing">
-  <h1>日常使用免费，<br>更多功能一次付费</h1>
-  <p class="lead">没有订阅。浏览、编辑和查询数据库一直免费。</p>
-  <p class="notice">Zousan 目前处于测试期：包括 Pro 功能在内的全部功能现在都免费，还没有任何东西需要购买。下面是计划中的方案和价格。</p>
+  <p class="badge">测试期：所有人免费使用全部功能</p>
+  <h1>连接和查询免费<br>AI 功能一次付费</h1>
+  <p class="lead">没有订阅。SSH 隧道、连接脚本和生产环境护栏都在免费版里。</p>
 
   <div class="plans">
     <article class="plan">
       <h2>Free</h2>
       <p class="price">$0 <span>永久免费</span></p>
+      <p class="plan-note">日常使用 PostgreSQL 需要的功能都在这里。</p>
       <ul>
-        <li>直连和 TLS 连接</li>
+        <li>直连、TLS 和 SSH 隧道连接</li>
+        <li>自定义 Pre-Connect 和 Pre-Tunnel 脚本</li>
         <li>浏览、筛选和编辑数据表</li>
         <li>带补全和历史记录的 SQL 编辑器</li>
         <li>可视化执行计划</li>
@@ -56,33 +58,62 @@
       </ul>
       <a class="button" href="/zh/#download">立即下载</a>
     </article>
-    <article class="plan featured">
+    <article class="plan">
       <h2>Pro</h2>
       <p class="price">$19.90 <span>一次付费</span></p>
+      <p class="plan-note">AI 功能，含一年版本更新。</p>
       <ul>
         <li>Free 的全部功能</li>
         <li>AI 编写、修复、解释 SQL 和执行计划</li>
         <li>让本机的 AI agent 读取数据库（MCP）</li>
-        <li>通过 SSH 隧道连接，支持 Pre-Tunnel 脚本</li>
-        <li>自定义 Pre-Connect Shell 脚本</li>
         <li>一年的版本更新</li>
         <li>可用于你所有的 Mac、PC 和 Linux 电脑</li>
       </ul>
-      <a class="button primary" href="/zh/#download">测试期免费试用</a>
+      <span class="button soon">正式收费后开放购买</span>
     </article>
-    <article class="plan">
-      <h2>Lifetime</h2>
-      <p class="price">$49.90 <span>一次付费</span></p>
+    <article class="plan featured">
+      <p class="ribbon">创始价</p>
+      <h2>创始版 Lifetime</h2>
+      <p class="price">$29.90 <span>一次付费</span></p>
+      <p class="plan-note">限前 50 名。计划中的常规价为 $49.90。</p>
       <ul>
         <li>Pro 的全部功能</li>
         <li>以后的所有版本更新</li>
         <li>无需续费</li>
-        <li>抢先使用 Beta 通道版本</li>
         <li>可用于你所有的 Mac、PC 和 Linux 电脑</li>
+        <li>30 天内可全额退款</li>
       </ul>
-      <a class="button" href="/zh/#download">测试期免费试用</a>
+      <span class="button soon">尚未开售</span>
     </article>
   </div>
+  <p class="note">现在还不能购买。正式收费前，不付款也能使用全部功能。</p>
+</section>
+
+<section id="timeline">
+  <h2>各个阶段会发生什么</h2>
+  <ol class="steps">
+    <li>
+      <p class="when">现在</p>
+      <h3>测试期</h3>
+      <p>所有人免费使用全部功能，包括 AI。目前没有任何东西出售。</p>
+    </li>
+    <li>
+      <p class="when">下一步</p>
+      <h3>创始版开售</h3>
+      <p>前 50 名以 $29.90 购买。应用对所有人都一样：创始版买的是以后的永久授权。</p>
+    </li>
+    <li>
+      <p class="when">之后</p>
+      <h3>正式收费</h3>
+      <p>创始用户在付款邮箱收到授权码。其他人更新到收费版后，先有 30 天 Pro 试用。</p>
+    </li>
+    <li>
+      <p class="when">试用结束</p>
+      <h3>只锁 AI</h3>
+      <p>没有授权时，AI 功能停用。连接、数据表、SQL 和其他功能照常使用。</p>
+    </li>
+  </ol>
+  <p class="note">如果最终没有推出付费版，我们会给所有创始用户全额退款。</p>
 </section>
 
 <section id="pricing-faq" class="narrow">
@@ -92,12 +123,12 @@
     <p>不需要。测试期间全部功能免费，目前也没有付款入口。</p>
   </details>
   <details>
-    <summary>开始收费以后会怎样？</summary>
-    <p>每个安装都先有 30 天的 Pro。之后 Free 功能照常使用，AI、SSH 隧道和连接脚本需要 Pro 或 Lifetime。</p>
+    <summary>我在用测试版，创始用户比我多了什么？</summary>
+    <p>测试期内没有区别，大家都能用全部功能。正式收费后，创始用户永久保留 AI 功能和以后的所有更新；没有授权的用户保留免费版功能，并有 30 天 Pro 试用。</p>
   </details>
   <details>
     <summary>保存的服务器和查询会丢失吗？</summary>
-    <p>不会，它们仍保存在你的电脑上。使用 SSH 隧道或连接脚本的服务器，在 30 天之后需要 Pro 或 Lifetime 才能再次连接。</p>
+    <p>不会。它们仍保存在你的电脑上，所有服务器都能照常连接，包括使用 SSH 隧道或连接脚本的服务器。</p>
   </details>
   <details>
     <summary>Pro 的一年更新期结束后呢？</summary>
